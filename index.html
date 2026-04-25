@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="lo">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <style>
+        /* ຕັ້ງຄ່າໃຫ້ເບົາທີ່ສຸດ ບໍ່ໂຫຼດ Font ຈາກເນັດ */
+        body { 
+            background: #000; 
+            color: #fff; 
+            font-family: sans-serif; 
+            margin: 0; 
+            padding: 10px; 
+            display: flex; 
+            flex-direction: column; 
+            align-items: center;
+            -webkit-tap-highlight-color: transparent;
+        }
+
+        .header { text-align: center; margin-top: 15px; }
+        .header h1 { color: #ff0000; font-size: 26px; margin: 0; font-weight: 900; }
+
+        /* ລາຍຊື່ຟັງຊັນ - ປັບໃຫ້ເລື່ອນງ່າຍ */
+        .scroll-area { 
+            width: 100%; 
+            max-width: 340px; 
+            height: 380px; 
+            overflow-y: auto; 
+            margin-top: 15px;
+            padding-right: 5px;
+        }
+
+        .box { 
+            background: #0d0d0d; 
+            border: 1px solid #222; 
+            padding: 15px; 
+            margin-bottom: 8px; 
+            border-radius: 12px; 
+            display: flex; 
+            justify-content: space-between; 
+            align-items: center; 
+        }
+
+        .box span { font-size: 15px; font-weight: bold; }
+
+        /* ປຸ່ມ Checkbox ແບບງ່າຍໆ (ບໍ່ກິນ RAM) */
+        input[type="checkbox"] { 
+            width: 25px; 
+            height: 25px; 
+            cursor: pointer;
+            accent-color: #ff0000;
+        }
+
+        /* ປຸ່ມແດງ ACTIVATE ALL SCRIPTS ແບບໃນຮູບ */
+        .btn-activate {
+            width: 100%; 
+            max-width: 340px; 
+            background: #ff0000; 
+            color: #000; 
+            border: none; 
+            padding: 22px; 
+            border-radius: 12px; 
+            font-size: 20px; 
+            font-weight: 900; 
+            margin-top: 15px;
+            cursor: pointer;
+            text-align: center;
+        }
+
+        /* ແຖບ Nav ລຸ່ມສຸດ - ໃຊ້ສັນຍະລັກ Text ເພື່ອຄວາມເບົາ */
+        .bottom-nav {
+            position: fixed; 
+            bottom: 10px; 
+            width: 90%; 
+            max-width: 340px;
+            background: #151515; 
+            border-radius: 40px; 
+            padding: 12px;
+            display: flex; 
+            justify-content: space-around; 
+            align-items: center;
+            border: 1px solid #333;
+        }
+
+        .nav-icon { 
+            color: #666; 
+            font-size: 22px; 
+            font-weight: bold; 
+            user-select: none;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="header">
+        <h1>FERD VIP MOD</h1>
+        <p style="color:#444; font-size:11px;">NO SOUND • ULTRA LIGHT</p>
+    </div>
+
+    <div class="scroll-area">
+        <div class="box"><span>🎯 ລັອກເປົ້າໝາຍ</span> <input type="checkbox"></div>
+        <div class="box"><span>🤯 ຍິງເຂົ້າຫົວ</span> <input type="checkbox"></div>
+        <div class="box"><span>🪄 ກະສຸນຕິດຕາມ</span> <input type="checkbox"></div>
+        <div class="box"><span>🔫 ຫຼຸດແຮງດີດ</span> <input type="checkbox"></div>
+        <div class="box"><span>🏃‍♂️ ແລ່ນໄວ X2</span> <input type="checkbox"></div>
+        <div class="box"><span>⬆️ ໂດດສູງ</span> <input type="checkbox"></div>
+        <div class="box"><span>📡 ເສົາອາກາດ</span> <input type="checkbox"></div>
+        <div class="box"><span>👻 ໂໝດຜີ</span> <input type="checkbox"></div>
+        <div class="box"><span>⚡ ປົດລັອກ FPS</span> <input type="checkbox"></div>
+        <div class="box"><span>🛡️ ກັນແບນ VIP</span> <input type="checkbox"></div>
+    </div>
+
+    <div class="btn-activate">ACTIVATE ALL SCRIPTS</div>
+
+    <div class="bottom-nav">
+        <span class="nav-icon">❮</span>
+        <span class="nav-item" style="color:#333">|</span>
+        <span class="nav-icon">❯</span>
+        <span class="nav-icon">📤</span>
+        <span class="nav-icon">🔖</span>
+        <span class="nav-icon">🧭</span>
+    </div>
+
+</body>
+</html>
